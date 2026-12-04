@@ -1,0 +1,15 @@
+{
+  "name": "student-management",
+  "version": "1.0.0",
+  "description": "Simple Student Management System using Node.js and Supabase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

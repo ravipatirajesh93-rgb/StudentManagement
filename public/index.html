@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <p class="eyebrow">CAMPUS ADMIN</p>
+        <h1>Student Management</h1>
+        <p class="sub">Add students and manage your student records.</p>
+      </div>
+      <span class="pill">Student Portal</span>
+    </header>
+
+    <section class="stats">
+      <article class="stat-card"><span>Total students</span><strong id="studentCount">0</strong></article>
+      <article class="stat-card"><span>Database</span><strong id="dbStatus">Not connected</strong></article>
+    </section>
+
+    <section class="panel">
+      <h2>Add a student</h2>
+      <form id="studentForm">
+        <label>Full name<input name="name" placeholder="e.g. Ravi Kumar" required></label>
+        <label>Email address<input name="email" type="email" placeholder="ravi@example.com" required></label>
+        <label>Phone number<input name="phone" placeholder="Phone number"></label>
+        <label>Course ID (optional)<input name="course_id" type="number" min="1" placeholder="1"></label>
+        <button type="submit">Add student</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section class="panel">
+      <div class="table-heading"><h2>Student records</h2><button class="secondary" id="refreshBtn" type="button">Refresh</button></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Action</th></tr></thead>
+          <tbody id="studentsBody"><tr><td colspan="4" class="empty">Connect Supabase to load records.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

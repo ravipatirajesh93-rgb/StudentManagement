@@ -1,0 +1,29 @@
+:root { font-family: Inter, system-ui, -apple-system, sans-serif; color: #172033; background: #f4f7fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.container { width: min(100% - 32px, 1050px); margin: 48px auto; }
+header, .table-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.eyebrow { color: #536dfe; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 4px 0; font-size: clamp(28px, 5vw, 40px); }
+.sub { color: #68748a; margin-top: 8px; }
+.pill { background: #e9edff; color: #4358d8; padding: 9px 14px; border-radius: 30px; font-size: 13px; }
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 28px 0; }
+.stat-card, .panel { background: white; border: 1px solid #e7ebf2; border-radius: 16px; padding: 22px; box-shadow: 0 8px 24px #23365b0a; }
+.stat-card span { display: block; color: #68748a; font-size: 13px; }
+.stat-card strong { display: block; margin-top: 8px; font-size: 25px; }
+.panel { margin: 18px 0; }
+h2 { font-size: 18px; margin: 0 0 18px; }
+form { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+label { display: grid; gap: 7px; color: #4c5870; font-size: 13px; }
+input { width: 100%; padding: 12px; border: 1px solid #dce2ed; border-radius: 9px; font: inherit; }
+button { border: 0; border-radius: 9px; padding: 12px 18px; background: #536dfe; color: white; font-weight: 700; cursor: pointer; }
+button:hover { filter: brightness(.95); }
+.secondary { background: #edf0ff; color: #4358d8; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 13px 10px; border-bottom: 1px solid #edf0f5; font-size: 14px; }
+th { color: #68748a; font-weight: 600; }
+.empty { color: #68748a; text-align: center; }
+.delete { background: #fff0f0; color: #c33; padding: 8px 12px; }
+#message { color: #4358d8; font-size: 13px; }
+@media (max-width: 650px) { .container { margin: 24px auto; } header { align-items: flex-start; flex-direction: column; } form, .stats { grid-template-columns: 1fr; } }
